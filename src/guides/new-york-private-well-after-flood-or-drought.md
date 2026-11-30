@@ -128,4 +128,4 @@ Use a lab certified by NYS DOH's **ELAP** for potable water, or ask your local h
 - **Which certified bulk-water facilities deliver to homes.** The DOH list gives names, certificate numbers and addresses only.
 - **The printed booklet is from February 2017** ("6562 2/17"). Its web version says the same things and shows no newer date. Some web addresses printed in the PDF (DEC's old well-contractor URL, Wadsworth's ELAP page) have since moved. The links on this page are the current ones.
 
-See also: [what to test well water for](/guides/what-to-test-well-water-for/) · [how much testing costs](/guides/how-much-does-well-water-testing-cost/) · [New York labs](/labs/new-york/).
+See also: [what to test well water for](/guides/what-to-test-well-water-for/) · [how much testing costs](/guides/how-much-does-well-water-testing-cost/) · [New York labs](/labs/new-york/) · [Massachusetts wells after a flood or drought](/guides/massachusetts-private-well-after-flood-or-drought/).
