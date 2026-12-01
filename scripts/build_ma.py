@@ -184,6 +184,7 @@ write_state('massachusetts', 'Massachusetts', 'MA', labs,
       {'label': 'Our guide: arsenic and uranium in Massachusetts bedrock wells (USGS study, gross-alpha sequence, labs certified for each test)', 'url': '/guides/massachusetts-arsenic-uranium-bedrock-wells/'},
       {'label': 'Our guide: PFAS testing for Massachusetts private wells (20 ppt PFAS6 vs EPA 4 ppt, the 6 residential labs with MassDEP PFAS certification, sampling and treatment rules)', 'url': '/guides/massachusetts-pfas-private-well-testing/'},
       {'label': 'Our guide: Massachusetts private wells after a flood or drought (MassDEP flood disinfection steps, when to test for coliform, dry-well contacts, drought FAQ, repair loans)', 'url': '/guides/massachusetts-private-well-after-flood-or-drought/'},
+      {'label': "Our guide: Massachusetts private well rules (no statewide testing requirement, what a board of health can require under MassDEP's model regulation, and the four options and cost estimates in MassDEP's March 2026 statewide-program report)", 'url': '/guides/massachusetts-private-well-rules-statewide-program-report/'},
      ],
     })
 

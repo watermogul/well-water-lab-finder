@@ -166,4 +166,4 @@ EEA's drought page lists:
 
 This is a summary of state guidance, not engineering or medical advice. When in doubt, call your local board of health or the MassDEP Drinking Water Program.
 
-See also: [Massachusetts certified labs](/labs/massachusetts/), [New York private wells after a flood or drought](/guides/new-york-private-well-after-flood-or-drought/), [shock chlorination](/guides/shock-chlorination-well-disinfection/), [how to collect a well water sample](/guides/how-to-collect-a-well-water-sample/) and [reading your results (MCLs)](/guides/reading-well-water-test-results-mcls/).
+See also: [Massachusetts certified labs](/labs/massachusetts/), [Massachusetts private well rules and MassDEP's 2026 statewide-program report](/guides/massachusetts-private-well-rules-statewide-program-report/), [New York private wells after a flood or drought](/guides/new-york-private-well-after-flood-or-drought/), [shock chlorination](/guides/shock-chlorination-well-disinfection/), [how to collect a well water sample](/guides/how-to-collect-a-well-water-sample/) and [reading your results (MCLs)](/guides/reading-well-water-test-results-mcls/).
