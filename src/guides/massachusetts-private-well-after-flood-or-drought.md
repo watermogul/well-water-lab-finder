@@ -155,7 +155,7 @@ If you used a temporary tank connected to your plumbing, had the well hydrofrack
 EEA's drought page lists:
 
 - **USDA Rural Development Section 504 Home Repair loans and grants.** USDA's page (read 2026-11-29): loans up to **$40,000** at a fixed **1%** over 20 years for low- and very-low-income homeowners who live in the home in an eligible rural area; grants up to **$10,000** (lifetime) only for people **62 or older** with very low income, to remove health and safety hazards; combined up to $50,000. Apply through your local Rural Development office.
-- **RCAP Solutions / SERCAP:** EEA lists free private well and septic assessments, and **1% loans up to $15,000** with up to 10-year repayment for eligible homeowners (income and property rules apply). EEA gives RCAP's contact for technical help and well testing and SERCAP's loan-fund contact on its page. We did not check these terms on RCAP's or SERCAP's own sites.
+- **RCAP Solutions / SERCAP:** EEA lists free private well and septic assessments, and **1% loans up to $15,000** with up to 10-year repayment for eligible homeowners (income and property rules apply). EEA gives RCAP's contact for technical help and well testing and SERCAP's loan-fund contact on its page. Update 2026-12-01: SERCAP's and RCAP Solutions' own pages confirm the $15,000 / 1% / up-to-10-year terms and list fees (3% application, 5% origination, $350 closing) and a Massachusetts income limit of $139,000; see [help paying for well repair or replacement](/guides/help-paying-for-well-repair-or-replacement/).
 
 ## What we could not verify
 
