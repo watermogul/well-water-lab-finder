@@ -1,12 +1,12 @@
-"""Builds src/_data/labs/ohio.json from Ohio EPA's Combined-Lab-List.pdf (November 2026 edition, file created 2026-10-30,
-md5 ab2501bd707e83d86ac0071798af02a8). Steps: curl the PDF, pdftotext -layout, python3 scripts/parse_oh.py <txt> <json>, then this.
+"""Builds src/_data/labs/ohio.json from Ohio EPA's Combined-Lab-List.pdf (December 2026 edition, file created 2026-11-30,
+md5 3ec152bd415b6095b190d11a3d1f50bf; previous: November 2026, created 2026-10-30, md5 ab2501bd707e83d86ac0071798af02a8). Steps: curl the PDF, pdftotext -layout, python3 scripts/parse_oh.py <txt> <json>, then this.
 Set OH_JSON to the parsed file. Every row on the list is published (75 rows); grouping is ours."""
 import json,os,re
-SRC=os.environ.get('OH_JSON','/workspace/src/oh2611/oh_nov2026.json')
-V='2026-11-11'
+SRC=os.environ.get('OH_JSON','/workspace/src/oh2612/oh_dec2026.json')
+V='2026-12-01'
 OH_SRC='https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/labcert/Combined-Lab-List.pdf'
 PROG='https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/ddgw-programs/laboratory-certification'
-SN="Ohio EPA, Laboratories Certified/Accepted to Perform Analyses on Public Drinking Water (November 2026)"
+SN="Ohio EPA, Laboratories Certified/Accepted to Perform Analyses on Public Drinking Water (December 2026)"
 # Plain-English hints are copied from the category key on page 1 of the same PDF (abridged).
 HINT={'Standard Chemistry':'Standard Chemistry (Ohio EPA key includes nitrate, nitrite, fluoride, chloride, sulfate, hardness, pH, TDS)',
  'Volatile Organic Compounds':'Volatile organic compounds (regulated VOCs, vinyl chloride, TTHM, HAAs)',
@@ -37,14 +37,14 @@ for r in raw:
     d=dict(name=r['name'],address=addr,city=city,phone=r['phone'],accredited_for=acc,group=g,
         detail='Columns as printed on the Ohio EPA list: '+printed+'.',
         habs=r['habs'],micro=r['micro'],chemistry=r['chem'],other=r['other'],
-        source_name=SN,source_url=OH_SRC,source_date='2026-11 (file created 2026-10-30)',last_verified=V)
+        source_name=SN,source_url=OH_SRC,source_date='2026-12 (file created 2026-11-30)',last_verified=V)
     if not r['phone']: d['note']='No phone number is printed on the Ohio EPA list for this lab.'
     if st!='OH': d['note']=(d.get('note','')+' Out-of-state lab accepted by Ohio EPA. Ask about shipping and hold times before you collect.').strip()
     out.append(d)
 out.sort(key=lambda r:({'main':0,'public':1,'limited':2}[r['group']],r['city'].lower(),r['name'].lower()))
 json.dump(dict(state='Ohio',slug='ohio',abbr='OH',
   list_source=dict(name='Ohio EPA Division of Drinking and Ground Waters — Laboratories Certified/Accepted to Perform Analyses on Public Drinking Water',
-    page_url=OH_SRC,program_url=PROG,report_date='November 2026 (PDF created 2026-10-30)'),
+    page_url=OH_SRC,program_url=PROG,report_date='December 2026 (PDF created 2026-11-30)'),
   last_verified=V,labs=out),open('src/_data/labs/ohio.json','w'),indent=1,ensure_ascii=False)
 print('OH',len(out),{g:sum(1 for x in out if x['group']==g) for g in('main','public','limited')})
 for g in ('main','public','limited'):

@@ -31,11 +31,11 @@
  "ohio": {
   "name": "Ohio",
   "abbr": "OH",
-  "title": "Ohio certified drinking-water labs: all 75 on Ohio EPA's November 2026 list",
-  "description": "Every lab on Ohio EPA's November 2026 list of labs certified or accepted for drinking-water testing: 44 Ohio labs for bacteria or chemistry, plus PFAS, radiochemistry and other specialty labs, with what each category covers.",
+  "title": "Ohio certified drinking-water labs: all 75 on Ohio EPA's December 2026 list",
+  "description": "Every lab on Ohio EPA's December 2026 list of labs certified or accepted for drinking-water testing: 44 Ohio labs for bacteria or chemistry, plus PFAS, radiochemistry and other specialty labs, with what each category covers.",
   "intro": [
-   "Ohio EPA's Division of Drinking and Ground Waters publishes one PDF of every laboratory it has certified or accepted to test drinking water. The current edition is headed \"November 2026\" (the file was created October 30, 2026). We downloaded it fresh on November 11, 2026 and list all 75 labs on it below, with the categories exactly as Ohio EPA prints them.",
-   "Compared with the September 30, 2026 file this page was first built from, one lab was removed: Eurofins Environment Testing North Central (formerly Metiri Analytical Group, Inc.), 4450 Johnston Parkway, Cleveland, is no longer on the list. All other rows were checked line by line and are unchanged. The list does not say why a lab was removed.",
+   "Ohio EPA's Division of Drinking and Ground Waters publishes one PDF of every laboratory it has certified or accepted to test drinking water. The current edition is headed \"December 2026\" (the file was created November 30, 2026). We downloaded it fresh on December 1, 2026 and list all 75 labs on it below, with the categories exactly as Ohio EPA prints them.",
+   "Compared with the November 2026 edition (checked November 11, 2026), one row changed: Microbac Laboratories' Marietta Division (158 Starlight Drive, Marietta) is now also listed for bacteria (Microbiological: MMO-MUG and Quanti-Tray); its chemistry and PFAS entries are unchanged. All other rows were checked line by line and are unchanged. Earlier, compared with the September 30, 2026 file this page was first built from, one lab was removed: Eurofins Environment Testing North Central (formerly Metiri Analytical Group, Inc.), 4450 Johnston Parkway, Cleveland, was no longer on the November list. The list does not say why a lab was removed or added.",
    "What the categories mean: the first page of the PDF has a key. \"Standard Chemistry\" covers tests including nitrate, nitrite, fluoride, chloride, sulfate, hardness, pH and TDS. \"Trace Metals\" covers primary metals including arsenic, lead, barium and mercury, and secondary metals including iron, manganese and sodium. \"Radiochemistry\" includes gross alpha, gross beta, radium-226/228 and uranium. Ohio EPA adds: \"Please contact individual lab(s) for detailed information about the analyses offered.\" A category on the list does not mean a lab runs every test in it.",
    "For a typical private-well check (bacteria, nitrate, arsenic), look for a lab with both a bacteria entry and Standard Chemistry plus Trace Metals. Looking for PFAS? Two Ohio labs are on the list for PFAS: Alliance Technical Group in Cuyahoga Falls and Microbac Laboratories' Marietta Division. The rest of the PFAS labs are out of state (last group).",
    "Before you call a lab, check with your local health district. Ohio EPA and the Ohio Department of Health both point private-well owners there first. See our guide to where to get well water tested in Ohio."
@@ -49,7 +49,7 @@
   ],
   "resources": [
    {
-    "label": "Ohio EPA: Laboratories Certified/Accepted to Perform Analyses on Public Drinking Water (PDF, November 2026)",
+    "label": "Ohio EPA: Laboratories Certified/Accepted to Perform Analyses on Public Drinking Water (PDF, December 2026)",
     "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/labcert/Combined-Lab-List.pdf"
    },
    {
@@ -74,7 +74,7 @@
   "public_note": "These are run by a water system, sewer district, health department or state agency. Some local health districts offer homeowner well testing for their own residents (see our Ohio guide), but this list does not say which. Call first.",
   "limited_heading": "Out-of-state labs and specialty-only labs (PFAS, radiochemistry, dioxin, asbestos, Cryptosporidium, algal toxins)",
   "limited_note": "Out-of-state labs are accepted by Ohio EPA, mostly for one specialty test such as PFAS. The six Ohio labs here are listed only for algal toxins (cyanotoxins and cyanobacteria), which matter for lakes and rivers, not wells. Ask any out-of-state lab about bottles, shipping and hold times before you collect.",
-  "chips_label": "On Ohio EPA's November 2026 list for:"
+  "chips_label": "On Ohio EPA's December 2026 list for:"
  },
  "new-hampshire": {
   "name": "New Hampshire",
