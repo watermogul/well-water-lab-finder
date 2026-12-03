@@ -119,7 +119,7 @@ Farmers and small businesses report to their city or town and board of health; f
 
 ### Find your well completion report first
 
-MassDEP says a well completion report helps a lot, especially for bedrock wells. Drillers have had to file them with the town and the state "since sometime in the 1960s." Legible reports are on the **EEA data portal** (eeaonline.eea.state.ma.us/portal): choose "Well Drilling," pick your town and well type "Domestic." Not all reports were filed; if yours isn't there, ask your board of health. It also helps to know how deep the pump or pump intake is set.
+MassDEP says a well completion report helps a lot, especially for bedrock wells. Drillers have had to file them with the town and the state "since sometime in the 1960s." Legible reports are on the **EEA data portal** (eeaonline.eea.state.ma.us/portal): choose "Well Drilling," pick your town and well type "Domestic." Not all reports were filed; if yours isn't there, ask your board of health. It also helps to know how deep the pump or pump intake is set. Step-by-step search tips, and lookups for other states: [how to find your well's drilling log](/guides/find-your-well-drilling-log-completion-report/).
 
 ### Signs and what MassDEP suggests
 

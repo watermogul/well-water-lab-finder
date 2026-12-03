@@ -59,7 +59,7 @@ From NHDES's *Before You Buy a Property* sheet (SSB-6) and VDH's FAQ:
 
 - **Where is the well, and what type is it?** NHDES notes wells "can be obscured by structures or even long grass."
 - **Has the water been tested? Has the well ever been disinfected?** (NHDES.) A recent shock chlorination can affect a bacteria result, so ask when it was done. See [shock chlorination](/guides/shock-chlorination-well-disinfection/).
-- **Is there a well record?** In New Hampshire, NHDES and the Water Well Board keep records of wells built since 1984 (NHDES OneStop). In Virginia, VDH says records weren't required before 1990, and the local health department can help find one. VDH also says "the current homeowner may have water testing and well maintenance records, and a well construction report."
+- **Is there a well record?** In New Hampshire, NHDES and the Water Well Board keep records of wells built since 1984 (NHDES OneStop). In Virginia, VDH says records weren't required before 1990, and the local health department can help find one. VDH also says "the current homeowner may have water testing and well maintenance records, and a well construction report." See [how to find a well's drilling log](/guides/find-your-well-drilling-log-completion-report/) for official lookups in eight states.
 - **Should the well itself be inspected?** NHDES encourages buyers "to have existing wells inspected to ensure they are properly sealed." VDH recommends that a stand-alone well inspection "be performed by a licensed water well service provider."
 - **What about the septic system?** NHDES's sheet covers septic approvals and maintenance in the same checklist, since the two systems sit on the same lot.
 
