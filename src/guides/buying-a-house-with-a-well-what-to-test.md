@@ -21,7 +21,7 @@ It depends on the state, and sometimes the town or the lender.
 - **Oregon: yes, the seller must test.** The Oregon Health Authority says the Domestic Well Testing Act (ORS 448.271) "applies to the sale or exchange of real estate with a domestic well". The seller must test for **arsenic, nitrate and coliform bacteria** at an accredited lab. Results "are valid for 1 year." The seller has 90 days to send the results to the buyer, and to send the RET form and results to OHA. Spring wells, irrigation-only wells and wells on undeveloped land are exempt.
 - **Virginia: not by the state.** VDH says its regulations "do not require well water quality testing for a property transfer," but "certain localities may require well water analysis" and lenders may require testing.
 - **New Hampshire: not by the state.** NHDES still recommends that buyers test "before purchasing a home with a private well, if the seller has not already provided a recent water test."
-- **New Jersey** has a Private Well Testing Act program for real estate sales. The NJDEP page blocked our fetch tonight, so we don't summarize its rules here; see our [New Jersey page](/labs/new-jersey/) for the official links.
+- **New Jersey, Maryland and Rhode Island** also require a well test as part of a sale. We summarize all four states' rules (who tests, which contaminants, how long results last) in [Which states require well water testing when a house is sold?](/guides/well-testing-required-at-home-sale-state-rules/), read 2026-12-03.
 
 For other states, start from our [state pages](/labs/) and ask the local health department.
 
