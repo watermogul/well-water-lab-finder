@@ -1,0 +1,2171 @@
+{
+ "state": "North Carolina",
+ "slug": "north-carolina",
+ "abbr": "NC",
+ "list_source": {
+  "name": "NC State Laboratory of Public Health: Certified Drinking Water Laboratories (commercial and health department lists)",
+  "page_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+  "program_url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html",
+  "report_date": "live state database, no date printed; queried December 4, 2026"
+ },
+ "last_verified": "2026-12-04",
+ "labs": [
+  {
+   "name": "NC State Laboratory of Public Health (through your county health department)",
+   "address": "4312 District Drive, Raleigh, NC 27607",
+   "city": "Raleigh",
+   "phone": "(919) 733-7308",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (26 listed)"
+   ],
+   "detail": "Lab No. 37501 on SLPH's Health Departments/Municipalities list; certified for 85 drinking-water contaminants in total.",
+   "note": "NCDHHS says private well water \"can be tested via the North Carolina State Laboratory (through your local health deparment) or a state-certified commerical lab,\" and that new wells tested by the State Lab are scheduled through the local health department. NCDHHS says to contact your local health department to schedule a test through the State Lab; ask your county Environmental Health program about bottles, fees and drop-off. NCDHHS says fees vary by county; none are listed here.",
+   "group": "main",
+   "website": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "source_url_2": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html",
+   "source_name_2": "NCDHHS Private Well Water Testing FAQs (last modified July 29, 2025)",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Pomona",
+   "address": "941 Corporate Center Drive, Pomona, CA 91768",
+   "city": "Pomona",
+   "phone": "(626) 386-1100",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (36 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 06701; certified for 111 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "SGS North America, Inc. - Wheat Ridge",
+   "address": "4036 Youngfield Street, Wheat Ridge, CO 80033",
+   "city": "Wheat Ridge",
+   "phone": "(303) 425-6021",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (29 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 08701; certified for 93 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Microbac Laboratories, Inc. - Dayville",
+   "address": "61 Louisa Viens Drive, Dayville, CT 06241",
+   "city": "Dayville",
+   "phone": "(860) 774-6814",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (33 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 09700; certified for 95 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Orlando",
+   "address": "481 Newburyport Avenue, Altamonte Sprng, FL 32701",
+   "city": "Altamonte Sprng",
+   "phone": "(407) 339-5984",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (35 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 12712; certified for 96 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Florida Radiochemistry Services, Inc.",
+   "address": "5456 Hoffner Avenue, Suite 201, Orlando, FL 32812",
+   "city": "Orlando",
+   "phone": "(407) 382-7733",
+   "accredited_for": [
+    "Uranium",
+    "Gross alpha",
+    "Radium"
+   ],
+   "detail": "NC SLPH Lab No. 12709; certified for 5 drinking-water contaminants in total. Full certified list: Gross Alpha; Gross Beta; Radium 226; Radium 228; Uranium. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services-Florida",
+   "address": "8 E Tower Circle, Ormond Beach, FL 32714",
+   "city": "Ormond Beach",
+   "phone": "(386) 672-5668",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (34 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 12710; certified for 107 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Savannah",
+   "address": "7001 Chatham Center Drive, Suite 600, Savannah, GA 31405",
+   "city": "Savannah",
+   "phone": "(912) 354-7858",
+   "accredited_for": [
+    "Nitrite",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 13701; certified for 16 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins South Bend",
+   "address": "110 South Hill Street, South Bend, IN 46617",
+   "city": "South Bend",
+   "phone": "(574) 233-4777",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "Gross alpha",
+    "Radium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (35 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 18700; certified for 120 drinking-water contaminants in total.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services, LLC - Madisonville",
+   "address": "825 Industrial Rd, Madisonville, KY 42431",
+   "city": "Madisonville",
+   "phone": "(270) 821-7375",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (34 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 21706; certified for 86 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical, LLC - East Longmeadow, MA",
+   "address": "39 Spruce Street, East Longmeadow, MA 01028",
+   "city": "East Longmeadow",
+   "phone": "(413) 525-2332",
+   "accredited_for": [
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 25703; certified for 6 drinking-water contaminants in total. Full certified list: HFPO-DA (GenX); PFBS; PFHxS; PFNA; PFOA; PFOS. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "NSF International",
+   "address": "789 N. Dixboro Road, Ann Arbor, MI 48105",
+   "city": "Ann Arbor",
+   "phone": "(734) 827-6851",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "Gross alpha",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (34 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 26701; certified for 89 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Merit Laboratories, Inc.",
+   "address": "2680 East Lansing Drive, East Lansing, MI 48823",
+   "city": "East Lansing",
+   "phone": "(517) 332-0167",
+   "accredited_for": [
+    "VOCs (21 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 26702; certified for 21 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Holt",
+   "address": "1914 Holloway Drive, Holt, MI 48842",
+   "city": "Holt",
+   "phone": "(517) 699-0345",
+   "accredited_for": [
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 26704; certified for 6 drinking-water contaminants in total. Full certified list: HFPO-DA (GenX); PFBS; PFHxS; PFNA; PFOA; PFOS. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "National Testing Laboratories, Ltd.",
+   "address": "556 South Mansfield Street, Ypsilanti, MI 48197",
+   "city": "Ypsilanti",
+   "phone": "(734) 483-8333",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (35 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 26700; certified for 104 drinking-water contaminants in total.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services- Minneapolis MN",
+   "address": "1700 Elm Street SE, Suite 200, Minneapolis, MN 55414",
+   "city": "Minneapolis",
+   "phone": "(612) 607-1700",
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Pesticides/SOCs (1 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 27700; certified for 6 drinking-water contaminants in total. Full certified list: Arsenic; Copper; Lead; Manganese; Mercury; Dioxin(2,3,7,8-TCDD). Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins St. Louis",
+   "address": "13715 Rider Trail North, Earth City, MO 63045",
+   "city": "Earth City",
+   "phone": "(314) 298-8566",
+   "accredited_for": [
+    "Uranium",
+    "Gross alpha",
+    "Radium"
+   ],
+   "detail": "NC SLPH Lab No. 29700; certified for 7 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Vital Drop Water Solutions",
+   "address": "15 Glenn Willow Drive, Unit 49, Arden, NC 28704",
+   "city": "Arden",
+   "phone": "(828) 490-5506",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37921; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Environmental Testing Solutions, Inc.",
+   "address": "351 Depot Street, Asheville, NC 28801",
+   "city": "Asheville",
+   "phone": "(828) 350-9364",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate"
+   ],
+   "detail": "NC SLPH Lab No. 37786; certified for 3 drinking-water contaminants in total. Mailing address: Po Box 7565, Asheville, NC 28802. Full certified list: Nitrate; Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services- Asheville NC",
+   "address": "1314 Patton Ave, Suite C, Asheville, NC 28806",
+   "city": "Asheville",
+   "phone": "(803) 227-2702",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 37712; certified for 14 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Water Quality Lab & Operations",
+   "address": "1522 Tynecastle Hwy, Banner Elk, NC 28604",
+   "city": "Banner Elk",
+   "phone": "(828) 898-6277",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Lead",
+    "Copper"
+   ],
+   "detail": "NC SLPH Lab No. 37770; certified for 8 drinking-water contaminants in total. Mailing address: P.o. Box 1167, Banner Elk, NC 28604.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Aqua Tech Service and Consulting",
+   "address": "7929 Hwy 105 S., Boone, NC 28607",
+   "city": "Boone",
+   "phone": "(828) 773-0971",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37919; certified for 2 drinking-water contaminants in total. Mailing address: 7929 Highway 105 South, Boone, NC 28607. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Built Env. Testing East - Cary",
+   "address": "730 SE Maynard Road, Cary, NC 27511",
+   "city": "Cary",
+   "phone": "(919) 481-1413",
+   "accredited_for": [],
+   "detail": "NC SLPH Lab No. 37912; certified for 1 drinking-water contaminant in total. Full certified list: Total Asbestos. Not certified in North Carolina for coliform bacteria.",
+   "group": "limited",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Raleigh",
+   "address": "104-A Woodwinds Industrial Court, Cary, NC 27511",
+   "city": "Cary",
+   "phone": "(919) 467-3090",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite"
+   ],
+   "detail": "NC SLPH Lab No. 37724; certified for 12 drinking-water contaminants in total. Mailing address: 104 - A Woodwinds Industrial Court, Cary, NC 27511.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "AA Analytical",
+   "address": "1284 Windy Ridge Road, Chapel Hill, NC 27517",
+   "city": "Chapel Hill",
+   "phone": "(919) 260-7302",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37922; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Charlotte Water - Environmental Lab Services",
+   "address": "4222 Westmont Drive, Charlotte, NC 28217",
+   "city": "Charlotte",
+   "phone": "(704) 493-6349",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37417; certified for 75 drinking-water contaminants in total. Charlotte Water is the City of Charlotte's utility; the list does not say it takes homeowner samples.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Chem-Bac Labs, Inc.",
+   "address": "2500 West Blvd., Charlotte, NC 28208",
+   "city": "Charlotte",
+   "phone": "(704) 394-6381",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37908; certified for 3 drinking-water contaminants in total. Full certified list: Temperature (UR); Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Charlotte",
+   "address": "449 Springbrook Road, Charlotte, NC 28217",
+   "city": "Charlotte",
+   "phone": "(704) 529-6364",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Fluoride",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (2 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37735; certified for 45 drinking-water contaminants in total. Mailing address: P.o. Box 240543, Charlotte, NC 28224-0543.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Clean Water Labs",
+   "address": "6343 S NC 9 Hwy, Columbus, NC 28722",
+   "city": "Columbus",
+   "phone": "(828) 393-4136",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate"
+   ],
+   "detail": "NC SLPH Lab No. 37900; certified for 3 drinking-water contaminants in total. Full certified list: Nitrate; Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Onterris Laboratories, LLC - Durham",
+   "address": "800 Capitola Drive #1, Durham, NC 27713",
+   "city": "Durham",
+   "phone": "(804) 358-8295",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37918; certified for 2 drinking-water contaminants in total. Mailing address: 1941 Reymet Road, Richmond, VA 23237. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services- Eden NC",
+   "address": "205 East Meadow Road Suite A, Eden, NC 27288",
+   "city": "Eden",
+   "phone": "(803) 227-2702",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite"
+   ],
+   "detail": "NC SLPH Lab No. 37738; certified for 11 drinking-water contaminants in total. Mailing address: 205 East Meadow Road, Eden, NC 27288.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "JLA International, Inc.",
+   "address": "145 Peanut Drive, Edenton, NC 27932",
+   "city": "Edenton",
+   "phone": "(252) 482-4456",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37785; certified for 3 drinking-water contaminants in total. Full certified list: Coliform; E. coli; Heterotrophic Bacteria (HPC).",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Microbac - Fayetteville Division",
+   "address": "2592 Hope Mills Road, Fayetteville, NC 28306",
+   "city": "Fayetteville",
+   "phone": "(910) 864-1920",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37714; certified for 9 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "EAS Testing Laboratory",
+   "address": "453 Depot Street, Franklin, NC 28734",
+   "city": "Franklin",
+   "phone": "(828) 524-2353",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37789; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Water Tech Laboratories, Inc.",
+   "address": "5 Pinewood Plaza Drive, Granite Falls, NC 28630",
+   "city": "Granite Falls",
+   "phone": "(828) 396-4444",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Lead",
+    "Copper"
+   ],
+   "detail": "NC SLPH Lab No. 37711; certified for 15 drinking-water contaminants in total. Mailing address: P.o. Box 1056, Granite Falls, NC 28630.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Scientific Analytical Institute",
+   "address": "4604 Dundas Dr., Greensboro, NC 27407",
+   "city": "Greensboro",
+   "phone": "(336) 292-3888",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Lead",
+    "Copper"
+   ],
+   "detail": "NC SLPH Lab No. 37791; certified for 9 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Specialty LLC",
+   "address": "616 Guilford College Rd. Suite G, Greensboro, NC 27409",
+   "city": "Greensboro",
+   "phone": "(336) 510-7333",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron"
+   ],
+   "detail": "NC SLPH Lab No. 37909; certified for 27 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Greenville",
+   "address": "114 Oakmont Drive, Greenville, NC 27858",
+   "city": "Greenville",
+   "phone": "(252) 756-6208",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (32 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37715; certified for 101 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "James & James Environmental Management, Inc.",
+   "address": "3801 Asheville Highway, Hendersonville, NC 28791",
+   "city": "Hendersonville",
+   "phone": "(828) 697-0063",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate"
+   ],
+   "detail": "NC SLPH Lab No. 37914; certified for 4 drinking-water contaminants in total. Mailing address: Po Box 519, Mountain Home, NC 28758. Full certified list: Nitrate; Orthophosphate (UR); Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services- Huntersville NC",
+   "address": "9800 Kincey Avenue, Suite 100, Huntersville, NC 28078",
+   "city": "Huntersville",
+   "phone": "(803) 227-2702",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37706; certified for 34 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Beacham Laboratory- Division of Environmental",
+   "address": "255a Wilmington Hwy, Jacksonville, NC 28540",
+   "city": "Jacksonville",
+   "phone": "(910) 392-0223",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37718; certified for 2 drinking-water contaminants in total. Mailing address: 6602 Windmill Way, Wilmington, NC 28405. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Dentisafe, Inc.",
+   "address": "800 W. Main Street, Suite E, Jamestown, NC 27282",
+   "city": "Jamestown",
+   "phone": "(336) 688-1400",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37917; certified for 3 drinking-water contaminants in total. Full certified list: Coliform; E. coli; Heterotrophic Bacteria (HPC).",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "EMSL Analytical, Inc.-Kernersville",
+   "address": "706 Gralin Street, Kernersville, NC 27284",
+   "city": "Kernersville",
+   "phone": "(336) 992-1025",
+   "accredited_for": [],
+   "detail": "NC SLPH Lab No. 37766; certified for 3 drinking-water contaminants in total. Full certified list: Amphibole; Chrysotile; Total Asbestos. Not certified in North Carolina for coliform bacteria.",
+   "group": "limited",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "TBL",
+   "address": "2401 West Fifth Street, Lumberton, NC 28358",
+   "city": "Lumberton",
+   "phone": "(910) 370-0371",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37781; certified for 2 drinking-water contaminants in total. Mailing address: Po Box 589, Lumberton, NC 28359. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Environmental Chemists - Outer Banks",
+   "address": "710 Bowsertown Road, Manteo, NC 27954",
+   "city": "Manteo",
+   "phone": "(252) 473-5702",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrite"
+   ],
+   "detail": "NC SLPH Lab No. 37796; certified for 3 drinking-water contaminants in total. Mailing address: Po Box 2228, Manteo, NC 27954. Full certified list: Nitrite; Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "K & W Laboratories, LLC",
+   "address": "1121 NC Hwy 24 27 W, Midland, NC 28107",
+   "city": "Midland",
+   "phone": "(704) 888-1211",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Lead",
+    "Copper",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 37767; certified for 21 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Kace Environmental Inc.",
+   "address": "2905 Wood Road, Mooresboro, NC 28114",
+   "city": "Mooresboro",
+   "phone": "(828) 657-1810",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate"
+   ],
+   "detail": "NC SLPH Lab No. 37798; certified for 3 drinking-water contaminants in total. Full certified list: Nitrate; Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "EMSL Analytical, Inc.-Raleigh",
+   "address": "2500 Gateway Centre Blvd., Suite 600, Morrisville, NC 27560",
+   "city": "Morrisville",
+   "phone": "(919) 465-3900",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37792; certified for 5 drinking-water contaminants in total. Mailing address: 2500 Gateway Centre Blvd,. Suite 600, Morrisville, NC 27560. Full certified list: Amphibole; Chrysotile; Total Asbestos; Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Earth Environmental Services",
+   "address": "2430 Barnett Road, Murphy, NC 28906",
+   "city": "Murphy",
+   "phone": "(828) 644-4835",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37760; certified for 4 drinking-water contaminants in total. Mailing address: Po Box 1410, Andrews, NC 28901. Full certified list: pH Units (UR); Temperature (UR); Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Mathews Water Treatment",
+   "address": "3191 Gela Road, Oxford, NC 27565",
+   "city": "Oxford",
+   "phone": "(919) 691-1056",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37903; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "EMSL Analytical Inc - Charlotte",
+   "address": "10801 Southern Loop Blvd., Pineville, NC 28134",
+   "city": "Pineville",
+   "phone": "(704) 525-2205",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 37907; certified for 15 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Byers Environmental, Inc.",
+   "address": "40 Little Cove Farm Lane, Pisgah Forest, NC 28768",
+   "city": "Pisgah Forest",
+   "phone": "(828) 577-9916",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37915; certified for 2 drinking-water contaminants in total. Mailing address: Po Box 729, Pisgah Forest, NC 28768. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Royal Water Works Inc.",
+   "address": "39 Pisgah Hwy, Pisgah Forest, NC 28768",
+   "city": "Pisgah Forest",
+   "phone": "(828) 506-5572",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37775; certified for 2 drinking-water contaminants in total. Mailing address: Po Box 778, Pisgah Forest, NC 28768. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Williams Environmental Testing",
+   "address": "290 Silver Fox Lane, Pisgah Forest, NC 28768",
+   "city": "Pisgah Forest",
+   "phone": "(828) 243-1707",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37910; certified for 3 drinking-water contaminants in total. Full certified list: Orthophosphate (UR); Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "RTI International",
+   "address": "3040 E. Cornwallis Road Johnson-234, R.t.p., NC 27709",
+   "city": "R.t.p.",
+   "phone": "(919) 485-5520",
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron"
+   ],
+   "detail": "NC SLPH Lab No. 37913; certified for 16 drinking-water contaminants in total. Mailing address: 3040 E. Cornwallis Road, R.t.p., NC 27709. Not certified in North Carolina for coliform bacteria.",
+   "group": "limited",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Tri State Water Systems",
+   "address": "6275 Georgia Drive, Randleman, NC 27317",
+   "city": "Randleman",
+   "phone": "(336) 706-0747",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37916; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Meritech, Inc.",
+   "address": "642 Tamco Road, Reidsville, NC 27320",
+   "city": "Reidsville",
+   "phone": "(336) 342-4748",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37740; certified for 64 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Cameron Testing Services Inc.",
+   "address": "219 S. Steele Street, Sanford, NC 27330",
+   "city": "Sanford",
+   "phone": "(919) 208-4240",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron"
+   ],
+   "detail": "NC SLPH Lab No. 37799; certified for 24 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Statesville Analytical, Holdings, LLC",
+   "address": "122 Court Street, Statesville, NC 28677",
+   "city": "Statesville",
+   "phone": "(704) 872-4697",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 37755; certified for 33 drinking-water contaminants in total. Mailing address: Po Box 228, Statesville, NC 28687.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Environmental, Inc.-Sylva",
+   "address": "2663 Skyland Dr., Sylva, NC 28779",
+   "city": "Sylva",
+   "phone": "(828) 586-5588",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron"
+   ],
+   "detail": "NC SLPH Lab No. 37754; certified for 15 drinking-water contaminants in total. Mailing address: P.o. Box 954, Cullowhee, NC 28723.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "WNC Independent Labs",
+   "address": "5 Vanna Ct., Weaverville, NC 28787",
+   "city": "Weaverville",
+   "phone": "(828) 552-5174",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37904; certified for 4 drinking-water contaminants in total. Mailing address: 149 Weaver Blvd #228, Weaverville, NC 28787. Full certified list: pH Units (UR); Temperature (UR); Coliform; E. coli.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Alliance Technical Group, LLC - Wilmington",
+   "address": "6319-D Carolina Beach Rd, Wilmington, NC 28412",
+   "city": "Wilmington",
+   "phone": "(910) 793-0128",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 37788; certified for 47 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Cape Fear Analytical, LLC",
+   "address": "3306 Kitty Hawk Road, Suite 120, Wilmington, NC 28405",
+   "city": "Wilmington",
+   "phone": "(910) 795-0421",
+   "accredited_for": [
+    "Pesticides/SOCs (1 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37901; certified for 1 drinking-water contaminant in total. Full certified list: Dioxin(2,3,7,8-TCDD). Not certified in North Carolina for coliform bacteria.",
+   "group": "limited",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Environmental Chemists, Inc.",
+   "address": "6602 Windmill Way, Wilmington, NC 28405",
+   "city": "Wilmington",
+   "phone": "(910) 392-0223",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (32 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37729; certified for 106 drinking-water contaminants in total.",
+   "group": "main",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Onterris Laboratories, LLC- Wilmington",
+   "address": "2712 Exchange Drive, Wilmington, NC 28405",
+   "city": "Wilmington",
+   "phone": "(910) 876-6895",
+   "accredited_for": [
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37920; certified for 6 drinking-water contaminants in total. Mailing address: 2712-2714 Exchange Drive, Wilmington, NC 28405. Full certified list: HFPO-DA (GenX); PFBS; PFHxS; PFNA; PFOA; PFOS. Not certified in North Carolina for coliform bacteria.",
+   "group": "limited",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "SGS North America, Inc. - Wilmington",
+   "address": "5500 Business Drive, Wilmington, NC 28405",
+   "city": "Wilmington",
+   "phone": "(910) 350-1903",
+   "accredited_for": [
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 37776; certified for 6 drinking-water contaminants in total. Full certified list: HFPO-DA (GenX); PFBS; PFHxS; PFNA; PFOA; PFOS. Not certified in North Carolina for coliform bacteria.",
+   "group": "limited",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Built Env. Test. East - Cherry Hill",
+   "address": "1006 Astoria Blvd, Cherry Hill, NJ 08034",
+   "city": "Cherry Hill",
+   "phone": "(856) 231-9449",
+   "accredited_for": [
+    "Lead"
+   ],
+   "detail": "NC SLPH Lab No. 34701; certified for 2 drinking-water contaminants in total. Mailing address: 1006 Astoria Blvd., Cherry Hill, NJ 08034. Full certified list: Lead; Total Asbestos. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "EMSL Analytical, Inc -New Jersey",
+   "address": "200 Route 130 North, Cinnaminson, NJ 08077",
+   "city": "Cinnaminson",
+   "phone": "(800) 220-3675",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "Gross alpha",
+    "Radium",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (2 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 34700; certified for 70 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Alliance Technical Group, LLC - Akron",
+   "address": "3310 Win Street, Cuyahoga Falls, OH 44223",
+   "city": "Cuyahoga Falls",
+   "phone": "(330) 253-8211",
+   "accredited_for": [
+    "Nitrate",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Radium"
+   ],
+   "detail": "NC SLPH Lab No. 39705; certified for 35 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Drinking Water & Ww Central, LLC",
+   "address": "1776 Marion Waldo Road, Marion, OH 43302",
+   "city": "Marion",
+   "phone": "(740) 389-5991",
+   "accredited_for": [
+    "Pesticides/SOCs (1 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 39707; certified for 1 drinking-water contaminant in total. Full certified list: Polychlorinated biphenyls PCB. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Aqua Pennsylvania, Inc.",
+   "address": "762 W. Lancaster Ave., Bryn Mawr, PA 19010",
+   "city": "Bryn Mawr",
+   "phone": "(610) 645-1145",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (5 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 42704; certified for 60 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services, LLC- Greensburg, PA",
+   "address": "1638 Roseytown Rd Suites 2, 3 & 4, Greensburg, PA 15601",
+   "city": "Greensburg",
+   "phone": "(724) 850-5600",
+   "accredited_for": [
+    "Uranium",
+    "Gross alpha",
+    "Radium"
+   ],
+   "detail": "NC SLPH Lab No. 42706; certified for 7 drinking-water contaminants in total. Mailing address: 1638 Roseytown Rd Suites 2, 3, & 4, Greensburg, PA 15601. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Lancaster Laboratories Env. Testing",
+   "address": "2425 New Holland Pike, Lancaster, PA 17601",
+   "city": "Lancaster",
+   "phone": "(223) 375-2114",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (1 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 42705; certified for 69 drinking-water contaminants in total. Mailing address: 2425 New Holland Pike, Lancaster, PA 17601-5994. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "ALS - Middletown",
+   "address": "301 Fulling Mill Road, Middletown, PA 17057",
+   "city": "Middletown",
+   "phone": "(717) 944-5541",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "VOCs (25 listed)",
+    "Pesticides/SOCs (34 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 42710; certified for 111 drinking-water contaminants in total.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "GEL Laboratories, LLC",
+   "address": "2040 Savage Rd., Charleston, SC 29407",
+   "city": "Charleston",
+   "phone": "(843) 556-8171",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "Gross alpha",
+    "Radium",
+    "Pesticides/SOCs (2 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 45709; certified for 37 drinking-water contaminants in total. Mailing address: 2040 Savage Road, Charleston, SC 29407. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Environmental Systems Testing Services",
+   "address": "2124 Wilderness Road, Conway, SC 29526",
+   "city": "Conway",
+   "phone": "(843) 347-7688",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 45708; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Alliance Technical Group, LLC - Greenville",
+   "address": "426 Fairforest Way, Greenville, SC 29607",
+   "city": "Greenville",
+   "phone": "(864) 232-1556",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 45710; certified for 67 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "South East Utilities Services, LLC",
+   "address": "7133 Sc-908, Gresham, SC 29546",
+   "city": "Gresham",
+   "phone": "(843) 344-2863",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 45711; certified for 4 drinking-water contaminants in total. Full certified list: pH Units (UR); Temperature (UR); Coliform; E. coli.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Black Creek Lab",
+   "address": "871 Mcnair Cemetery Rd, Ruby, SC 29741",
+   "city": "Ruby",
+   "phone": "(843) 517-1769",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 45712; certified for 4 drinking-water contaminants in total. Full certified list: pH Units (UR); Temperature (UR); Coliform; E. coli.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Eurofins Testamerica - Knoxville",
+   "address": "5815 Middlebrook Pike, Knoxville, TN 37921",
+   "city": "Knoxville",
+   "phone": "(865) 291-3000",
+   "accredited_for": [
+    "Pesticides/SOCs (1 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 21705; certified for 1 drinking-water contaminant in total. Full certified list: Dioxin(2,3,7,8-TCDD). Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services-Esc",
+   "address": "12065 Lebanon Road, Mt Juliet, TN 37122",
+   "city": "Mt Juliet",
+   "phone": "(615) 773-9737",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "Gross alpha",
+    "Radium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (8 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 21704; certified for 81 drinking-water contaminants in total.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Universal Laboratories",
+   "address": "20 Research Drive, Hampton, VA 23666",
+   "city": "Hampton",
+   "phone": "(757) 865-0880",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Copper",
+    "Iron"
+   ],
+   "detail": "NC SLPH Lab No. 51706; certified for 14 drinking-water contaminants in total.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Southwest Soils and Water Testing",
+   "address": "305 Oak Street, Hillsville, VA 24343",
+   "city": "Hillsville",
+   "phone": "(276) 728-3222",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 51707; certified for 2 drinking-water contaminants in total. Full certified list: Coliform; E. coli.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Amerisci Richmond",
+   "address": "13635 Genito Road, Midlothian, VA 23112",
+   "city": "Midlothian",
+   "phone": "(804) 763-1200",
+   "accredited_for": [],
+   "detail": "NC SLPH Lab No. 51702; certified for 3 drinking-water contaminants in total. Full certified list: Amphibole; Chrysotile; Total Asbestos. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Environmental Hazards Services, LLC",
+   "address": "7469 Whitepine Road, N. Chesterfield, VA 23832",
+   "city": "N. Chesterfield",
+   "phone": "(804) 275-4788",
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese"
+   ],
+   "detail": "NC SLPH Lab No. 51715; certified for 4 drinking-water contaminants in total. Full certified list: Arsenic; Copper; Lead; Manganese. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Cornwell Engineering Group, Inc.",
+   "address": "712 Gum Rock Court, Newport News, VA 23606",
+   "city": "Newport News",
+   "phone": "(757) 873-1534",
+   "accredited_for": [
+    "Lead",
+    "Copper",
+    "VOCs (5 listed)",
+    "Pesticides/SOCs (6 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 51705; certified for 16 drinking-water contaminants in total. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Mid-Atlantic Laboratories, Inc.",
+   "address": "224 Main Street Suite 1, Port Royal, VA 22535",
+   "city": "Port Royal",
+   "phone": "(804) 742-5577",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite"
+   ],
+   "detail": "NC SLPH Lab No. 51704; certified for 5 drinking-water contaminants in total. Mailing address: P. O. Box 817, King George, VA 22485. Full certified list: Nitrate; Nitrite; Coliform; E. coli; Heterotrophic Bacteria (HPC).",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Onterris Laboratories, LLC - Richmond",
+   "address": "1941 Reymet Road, Richmond, VA 23237",
+   "city": "Richmond",
+   "phone": "(804) 358-8295",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron",
+    "Fluoride",
+    "Uranium",
+    "VOCs (26 listed)",
+    "Pesticides/SOCs (30 listed)"
+   ],
+   "detail": "NC SLPH Lab No. 51714; certified for 98 drinking-water contaminants in total.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Analytical Services Inc.",
+   "address": "130 Allen Brook Lane, Williston, VT 05495",
+   "city": "Williston",
+   "phone": "(802) 878-5138",
+   "accredited_for": [],
+   "detail": "NC SLPH Lab No. 50700; certified for 1 drinking-water contaminant in total. Full certified list: Cryptosporidium (UR). Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Pace Analytical Services, LLC - Beaver, WV",
+   "address": "225 Industrial Park Road, Beaver, WV 25813",
+   "city": "Beaver",
+   "phone": "(304) 255-2500",
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "Iron"
+   ],
+   "detail": "NC SLPH Lab No. 54700; certified for 20 drinking-water contaminants in total. Mailing address: Po Box 286, Beaver, WV 25813. Not certified in North Carolina for coliform bacteria.",
+   "group": "outofstate",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Commercial Laboratories (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Buncombe County Health Dept.",
+   "address": "40 Coxe Ave., Asheville, NC 28801",
+   "city": "Asheville",
+   "phone": "(828) 250-5124",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37505 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants. Mailing address: Po Box 7407, Asheville, NC 28801.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Toe River Health District - Mitchell County",
+   "address": "130 Forest Service Drive, Suite A, Bakersville, NC 28705",
+   "city": "Bakersville",
+   "phone": "(828) 688-2371",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37548 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Brunswick County Health Department",
+   "address": "25 Courthouse Drive NE, Bolivia, NC 28422",
+   "city": "Bolivia",
+   "phone": "(910) 253-2261",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37538 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants. Mailing address: Po Box 9, Bolivia, NC 28422.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Transylvania County Env. Health",
+   "address": "106 E. Morgan Street, Suite 105, Brevard, NC 28712",
+   "city": "Brevard",
+   "phone": "(828) 884-3139",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37545 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Haywood County Health & Human Services Agency",
+   "address": "157 Paragon Parkway Ste. 800, Clyde, NC 28721",
+   "city": "Clyde",
+   "phone": "(828) 356-2261",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37509 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Surry County Health Dept.",
+   "address": "118 Hamby Road, Dobson, NC 27017",
+   "city": "Dobson",
+   "phone": "(336) 401-8325",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37540 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Durham County Health Department",
+   "address": "414 E. Main Street, Durham, NC 27701",
+   "city": "Durham",
+   "phone": "(919) 560-7975",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37523 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Macon County Health Dept.",
+   "address": "1830 Lakeside Drive, Franklin, NC 28734",
+   "city": "Franklin",
+   "phone": "(828) 349-2447",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37522 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Gaston County Health Dept.",
+   "address": "991 W. Hudson Street, Gastonia, NC 28052",
+   "city": "Gastonia",
+   "phone": "(704) 853-5200",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37507 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Guilford County Health Dept.",
+   "address": "1100 E Wendover Ave, Greensboro, NC 27405",
+   "city": "Greensboro",
+   "phone": "(336) 641-4607",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37511 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Clay County Health Department",
+   "address": "345 Courthouse Dr., Hayesville, NC 28904",
+   "city": "Hayesville",
+   "phone": "(828) 389-8052",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37535 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants. Mailing address: P.o. Box 55, Hayesville, NC 28904.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Henderson County Health Department",
+   "address": "1200 Spartanburg Hwy, Hendersonville, NC 28792",
+   "city": "Hendersonville",
+   "phone": "(828) 694-6109",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37543 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Catawba County Health Department",
+   "address": "3070 Eleventh Avenue Drive SE, Hickory, NC 28602",
+   "city": "Hickory",
+   "phone": "(828) 695-5815",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37532 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Northampton County Health Dept.",
+   "address": "9495 NC 305 Hwy, Jackson, NC 27845",
+   "city": "Jackson",
+   "phone": "(252) 534-5841",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37508 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants. Mailing address: P.o. Box 635, Jackson, NC 27845.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Lincoln County Health Department",
+   "address": "200 Gamble Drive, Lincolnton, NC 28092",
+   "city": "Lincolnton",
+   "phone": "(704) 736-8636",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37537 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Franklin County Health Department",
+   "address": "107 Industrial Drive, Suite C, Louisburg, NC 27549",
+   "city": "Louisburg",
+   "phone": "(919) 496-2533",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37521 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Union County Health Department",
+   "address": "2330 Concord Ave., Monroe, NC 28110",
+   "city": "Monroe",
+   "phone": "(704) 296-4851",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37517 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Carteret County Environmental Health",
+   "address": "3820 A Bridges Street, Morehead City, NC 28557",
+   "city": "Morehead City",
+   "phone": "(252) 728-8499",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37542 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Cherokee County Health Dept.",
+   "address": "228 Hilton Street, Murphy, NC 28906",
+   "city": "Murphy",
+   "phone": "(828) 837-1215",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37513 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Nash County Health Department",
+   "address": "214 S. Barnes Street, Nashville, NC 27856",
+   "city": "Nashville",
+   "phone": "(252) 459-1340",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37529 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants. Mailing address: Po Box 849, Nashville, NC 27856.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Craven County Health Dept.-Env Health Lab",
+   "address": "2818 Neuse Blvd., New Bern, NC 28562",
+   "city": "New Bern",
+   "phone": "(252) 636-4920",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37512 (Health Departments/Municipalities list); certified for 3 drinking-water contaminants. Mailing address: P.o. Box 12610, New Bern, NC 28561.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Toe River Health District - Avery County",
+   "address": "545 Schultz Circle, Newland, NC 28657",
+   "city": "Newland",
+   "phone": "(828) 733-6031",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37547 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants. Mailing address: Po Box 325, Newland, NC 28657.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Wake County Human Services-Public Health Ctr.",
+   "address": "200 Swinburne Street, Raleigh, NC 27610",
+   "city": "Raleigh",
+   "phone": "(919) 250-4437",
+   "accredited_for": [
+    "Coliform",
+    "E. coli",
+    "Nitrite",
+    "Copper",
+    "Fluoride"
+   ],
+   "detail": "NC SLPH Lab No. 37503 (Health Departments/Municipalities list); certified for 10 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "Jackson County Health Dept.",
+   "address": "538 Scotts Creek Road, Sylva, NC 28779",
+   "city": "Sylva",
+   "phone": "(828) 587-8247",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37515 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "name": "New Hanover County Health Dept.",
+   "address": "1650 Greenfield Street, Wilmington, NC 28401",
+   "city": "Wilmington",
+   "phone": "(910) 798-6642",
+   "accredited_for": [
+    "Coliform",
+    "E. coli"
+   ],
+   "detail": "NC SLPH Lab No. 37502 (Health Departments/Municipalities list); certified for 2 drinking-water contaminants.",
+   "group": "public",
+   "source_name": "NC State Laboratory of Public Health: Certified Drinking Water Health Departments/Municipalities (live database, lab detail page)",
+   "source_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+   "source_date": "live database, no date printed; queried 2026-12-04",
+   "last_verified": "2026-12-04"
+  }
+ ]
+}

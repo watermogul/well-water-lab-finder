@@ -1623,5 +1623,55 @@
   ],
   "name": "Delaware",
   "abbr": "DE"
+ },
+ "north-carolina": {
+  "title": "North Carolina well water testing: 43 state-certified labs for bacteria, plus county health department labs (Dec 2026)",
+  "description": "Every lab on North Carolina's certified drinking-water lab lists that a well owner might use: 43 NC labs certified for coliform and E. coli, 25 county health department labs, and what each is certified to test (arsenic, nitrate, lead, uranium, PFAS). Checked December 4, 2026.",
+  "intro": [
+   "North Carolina has two routes for testing a private well. NCDHHS says well water \"can be tested via the North Carolina State Laboratory (through your local health deparment) or a state-certified commerical lab,\" and that \"specific procedures, fees and ordinances may vary from county to county.\" Start with your county health department's Environmental Health program: it can tell you what the State Lab test costs in your county and how to get bottles.",
+   "The labs below come from the State Laboratory of Public Health (SLPH) certification database. SLPH certifies labs to test drinking water \"for compliance\" (public water systems), test by test. We pulled its full commercial list (89 labs, 49 of them in North Carolina) and its health department/municipal list (151 labs) on December 4, 2026, then opened every lab's detail page to copy its address and the contaminants it is certified for. The database prints no revision date.",
+   "What to test and when, per NCDHHS: total and fecal coliform bacteria every year; heavy metals, nitrate, nitrite, lead and copper every two years; pesticides and VOCs every five years (yearly if a pesticide is used nearby). Test after repairs, flooding, or a change in taste, color or odor, and test for nitrate if someone is pregnant or there is an infant at home. NCDHHS says many North Carolina wells have \"too much lead, arsenic, iron, manganese, low pH, and harmful bacteria.\"",
+   "New wells: under G.S. 87-97(h), within 30 days after the certificate of completion, the county health department must test (or make sure a certified lab tests) a new well for arsenic, barium, cadmium, chromium, copper, fluoride, lead, iron, magnesium, manganese, mercury, nitrates, nitrites, selenium, silver, sodium, zinc, pH and bacterial indicators. Each county keeps a registry of permitted wells with their test results, searchable by address."
+  ],
+  "caveats": [
+   "Certification here is for drinking-water compliance testing. The SLPH lists do not say whether a lab accepts samples from homeowners, its prices, or its turnaround. Call first and ask whether it tests private wells and is certified in North Carolina for each test you need.",
+   "The grouping is ours. \"Main\" is the State Lab plus North Carolina commercial labs whose SLPH detail page lists both Coliform and E. coli. County health department labs (from the Health Departments/Municipalities list) are shown separately: some test samples for their own county's well program; the list does not say which. Water-utility labs on that list (city and county water plants) and the Fort Bragg Army lab are left out.",
+   "Chips show selected contaminants as printed on each lab's detail page (VOC, pesticide and PFAS counts are how many of those compounds the lab is certified for). Full lists are on SLPH's site. Several labs are certified only for bacteria, or only for PFAS or asbestos.",
+   "Names, addresses and phones are copied from SLPH (shown in title case). We did not check lab websites, so none are linked. No prices are shown; SLPH does not publish them and we did not collect county State Lab fees."
+  ],
+  "main_heading": "State Lab and North Carolina labs certified for coliform and E. coli",
+  "public_heading": "County health department labs and Charlotte Water on the SLPH lists",
+  "public_note": "These labs are run by county health departments (and one city utility). Your county Environmental Health program is the place to ask about well testing; the list does not say whether a lab takes outside samples.",
+  "limited_heading": "North Carolina commercial labs not certified for bacteria",
+  "limited_note": "On SLPH's commercial list but with no coliform certification: PFAS, asbestos, metals or other specialty work. Useful only for those specific tests.",
+  "oos_heading": "Out-of-state labs certified by North Carolina",
+  "oos_note": [
+   "These 40 commercial labs outside North Carolina hold NC drinking-water certification, mostly for chemistry (metals, VOCs, pesticides, PFAS, radiochemistry). Bacteria samples must reach a lab quickly, so for coliform use an in-state lab. For chemistry, ask the lab about shipping kits."
+  ],
+  "chips_label": "Certified by NC SLPH for (selected):",
+  "resources": [
+   {
+    "label": "NC SLPH: Certified drinking water laboratory search (pick contaminants, or view all labs)",
+    "url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp"
+   },
+   {
+    "label": "NCDHHS: Private Well Water Testing FAQs (when and what to test)",
+    "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+   },
+   {
+    "label": "NCDHHS: Private Wells program page (results tool, fact sheets, flood guidance)",
+    "url": "https://epi.dph.ncdhhs.gov/oee/programs/wellwater.html"
+   },
+   {
+    "label": "NC SLPH: Environmental Sciences laboratory certification",
+    "url": "https://slph.dph.ncdhhs.gov/environmentalsciences/certification/default.asp"
+   },
+   {
+    "label": "N.C. General Statutes 87-97: well permits and new-well testing",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-97.html"
+   }
+  ],
+  "name": "North Carolina",
+  "abbr": "NC"
  }
 }

@@ -29,35 +29,6 @@
     ],
     "last_verified": "2026-11-02"
   },
-  "north-carolina": {
-    "name": "North Carolina",
-    "abbr": "NC",
-    "list_type": "interactive search",
-    "resources": [
-      {
-        "label": "NC State Laboratory of Public Health: certified drinking water lab search",
-        "url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
-        "kind": "lab list",
-        "checked": "loaded"
-      },
-      {
-        "label": "NCDHHS: Private well water testing FAQs",
-        "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html",
-        "kind": "program",
-        "checked": "loaded"
-      }
-    ],
-    "facts": [
-      "NCDHHS says new private wells must be tested by the State Laboratory of Public Health (arranged through your county health department) or a state-certified commercial lab, within 30 days of completion.",
-      "For existing wells, NCDHHS says to contact your county Environmental Health program or a certified commercial lab; procedures and fees vary by county."
-    ],
-    "fees": [],
-    "unverified": [
-      "County fees vary and we have not collected them.",
-      "The state search lets you pick contaminants; we did not copy its results."
-    ],
-    "last_verified": "2026-11-02"
-  },
   "illinois": {
     "name": "Illinois",
     "abbr": "IL",
