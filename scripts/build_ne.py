@@ -2,15 +2,16 @@
 Replaces the thin /labs/nebraska/ state-guide with a full listing.
 SRC_DIR must contain certified_labs.pdf (PDF created 2024-05-22; server Last-Modified Sat, 23 May 2026 03:25:19 GMT;
 md5 e7ebffe44e8bccfd9f48876a137a72c4). The builder asserts the PDF text still holds the 5 certificate numbers
-and addresses transcribed below, so a changed list fails loudly."""
+and addresses transcribed below, so a changed list fails loudly.
+Re-verified 2026-12-08: certified_labs.pdf re-fetched (same md5 and Last-Modified), copies in /workspace/src-ne2612."""
 import os, sys, re, json, subprocess
 from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
 import more_lib
 from more_lib import write_state
 
-SRC_DIR = os.environ.get('SRC_DIR', '/workspace/src-ne')
-V = '2026-11-15'
+SRC_DIR = os.environ.get('SRC_DIR', '/workspace/src-ne2612')
+V = '2026-12-08'  # re-verified 2026-12-08 (PDF byte-identical; lab/agency pages re-read); first built 2026-11-15
 more_lib.V = V
 URL = 'https://dhhs.ne.gov/Public%20Health%20Lab%20Documents/certified%20labs.pdf'
 SN = 'Nebraska DHHS: Certified Labs (PDF)'
@@ -38,11 +39,11 @@ COL = 'Total coliform/E. coli (Colilert, SM 9223B)'
 rows = [
   dict(cert='NE-04-01', name='Central District Health Department', street='1137 South Locust', cityline='Grand Island, NE 68801', city='Grand Island',
        chips=[COL], group='main', phone='(308) 385-5175',
-       note='Takes private-well samples. Its water testing page (fetched 2026-11-15) says to request a sample kit by calling the laboratory office at 308-385-5175 or emailing waterlab@cdhd.ne.gov, recommends testing private wells every year for coliform bacteria, and lists test costs of coliform $27.00 and nitrate, hardness, fluoride and pH $25.00 each. On the DHHS list it is certified only for coliform/E. coli, so ask whether the other tests are certified if you need certified results.',
-       s2=(CDHD, 'Central District Health Department: Water Testing page (fetched 2026-11-15)')),
+       note='Takes private-well samples. Its water testing page (fetched 2026-11-15, re-checked 2026-12-08) says to request a sample kit by calling the laboratory office at 308-385-5175 or emailing waterlab@cdhd.ne.gov, recommends testing private wells every year for coliform bacteria, and lists test costs of coliform $27.00 and nitrate, hardness, fluoride and pH $25.00 each. On the DHHS list it is certified only for coliform/E. coli, so ask whether the other tests are certified if you need certified results.',
+       s2=(CDHD, 'Central District Health Department: Water Testing page (fetched 2026-11-15, re-checked 2026-12-08)')),
   dict(cert='NE-04-03', name='Enviro Services Inc.', street='818 S. Beltline Hwy East', cityline='Scottsbluff, NE 69361', city='Scottsbluff',
        chips=[COL], group='main', phone=None,
-       note='We could not load this lab\'s own website on 2026-11-15, so no phone number, prices or homeowner services are shown. It is on the DHHS list and on the Southwest Nebraska Public Health Department\'s list of certified labs for well owners.',
+       note='We could not load this lab\'s own website on 2026-11-15 or 2026-12-08, so no phone number, prices or homeowner services are shown. It is on the DHHS list and on the Southwest Nebraska Public Health Department\'s list of certified labs for well owners.',
        s2=(SWNPHD, 'Southwest Nebraska Public Health Dept: Private Well Water (lists Nebraska certified labs)')),
   dict(cert='NE-04-04', name='Metropolitan Utilities District (as printed: "Metropolitan Utilities Districts")', street='2710 Grebe Street', cityline='Omaha, NE 68111', city='Omaha',
        chips=[COL], group='public', phone=None,
@@ -51,12 +52,12 @@ rows = [
   dict(cert='NE-04-05', name='Midwest Laboratories, Inc.', street='13611 B Street', cityline='Omaha, NE 68144', city='Omaha',
        chips=['Total coliform/E. coli (Quanti-Tray 2000, SM 9223B)', 'Nitrate as N (EPA 300.0)', 'Nitrite as N (SM 4500-NO2-B)', 'Nitrate/nitrite as N (EPA 353.2)', 'Copper (EPA 200.8)', 'Lead (EPA 200.7, as printed)', 'VOCs (EPA 524.2)', 'Fluoride (EPA 300.0; printed "Floride")'],
        group='main', phone='(402) 334-7770',
-       note='DHHS marks this lab "(by reciprocity)". Its environmental testing page (fetched 2026-11-15) lists water packages including W4 (nitrate-nitrite nitrogen by EPA 353.2, total coliform, E. coli) at $38.50, W3 Water Quality (coliform, E. coli, nitrate, hardness, iron, manganese, sodium, fluoride, pH and more) at $82.00, and W5: FHA Loan (total coliform, fecal coliform, E. coli, nitrate, nitrite, lead) at $104.50, and says bacteria samples must be received within 24 hours of sampling. It accepts drop-off Monday through Friday, 8 am to 4 pm, at the Omaha address. Confirm which tests on a package are run under its Nebraska certification.',
-       s2=(MWL, 'Midwest Laboratories: Environmental testing packages (fetched 2026-11-15)')),
+       note='DHHS marks this lab "(by reciprocity)". Its environmental testing page (fetched 2026-11-15, re-checked 2026-12-08) lists water packages including W4 (nitrate-nitrite nitrogen by EPA 353.2, total coliform, E. coli) at $38.50, W3 Water Quality (coliform, E. coli, nitrate, hardness, iron, manganese, sodium, fluoride, pH and more) at $82.00, and W5: FHA Loan (total coliform, fecal coliform, E. coli, nitrate, nitrite, lead) at $104.50, and says bacteria samples must be received within 24 hours of sampling. It accepts drop-off Monday through Friday, 8 am to 4 pm, at the Omaha address. Confirm which tests on a package are run under its Nebraska certification.',
+       s2=(MWL, 'Midwest Laboratories: Environmental testing packages (fetched 2026-11-15, re-checked 2026-12-08)')),
   dict(cert='NE-04-06', name='American Agricultural Laboratory', street='700 East D Street', cityline='McCook, NE 69001', city='McCook',
        chips=[COL, 'Nitrate/nitrite (EPA 353.2)'], group='main', phone='(308) 345-3670',
-       note='Its own website (fetched 2026-11-15) prints the address as 700 West D Street, McCook, and says the lab was acquired by Brookside Laboratories, Inc. on September 1, 2026; the DHHS list predates that, so ask whether its Nebraska certification is unchanged. Its water page lists a "Household Suitability" package (minerals, nitrate, iron, manganese, total coliform and E. coli) and a nitrate plus total coliform/E. coli "purity" package. We did not show its prices because the page does not pair each price clearly with a package.',
-       s2=(AAL_W, 'American Agricultural Laboratory: Water analysis packages (fetched 2026-11-15)')),
+       note='Its own website (fetched 2026-11-15, re-checked 2026-12-08) prints the address as 700 West D Street, McCook, and says the lab was acquired by Brookside Laboratories, Inc. on September 1, 2026; the DHHS list predates that, so ask whether its Nebraska certification is unchanged. Its water page lists a "Household Suitability" package (minerals, nitrate, iron, manganese, total coliform and E. coli) and a nitrate plus total coliform/E. coli "purity" package. We did not show its prices because the page does not pair each price clearly with a package.',
+       s2=(AAL_W, 'American Agricultural Laboratory: Water analysis packages (fetched 2026-11-15, re-checked 2026-12-08)')),
 ]
 labs = []
 for r in rows:
