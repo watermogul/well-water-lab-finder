@@ -60,5 +60,6 @@ write_state('virginia', 'Virginia', 'VA', out,
  'resources': [
   {'label': 'DCLS: Drinking Water Laboratories with certification detail (Excel, current as of 8/1/2026)', 'url': URL},
   {'label': 'DCLS: Find a Lab (accredited and certified laboratory lists)', 'url': PAGE},
+  {'label': "Our guide: Virginia private wells after a flood or hurricane (VDH's December 2026 flood advisory, Virginia Tech bleach table, retesting, $70 Extension clinics)", 'url': '/guides/virginia-private-well-after-flood-or-hurricane/'},
   {'label': 'Virginia Department of Health: private well program', 'url': 'https://www.vdh.virginia.gov/environmental-health/onsite-water-programs/private-well-program/'},
  ]})
