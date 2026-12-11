@@ -138,6 +138,10 @@
         "url": "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services",
         "kind": "program",
         "checked": "loaded"
+      },
+      {
+        "label": "Our guide: South Carolina private wells after a flood or hurricane (SCDES steps, one-gallon bleach method, $20 SCDES bacteria kits, regional offices by county, certified labs)",
+        "url": "/guides/south-carolina-private-well-after-flood-or-hurricane/"
       }
     ],
     "facts": [
