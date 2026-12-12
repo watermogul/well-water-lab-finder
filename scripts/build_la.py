@@ -248,6 +248,7 @@ write_state('louisiana', 'Louisiana', 'LA', labs,
       {'label': 'LDH: Sample drop-off locations (LDH labs and parish health units, PDF)', 'url': SITES},
       {'label': 'LDH: Certified drinking water chemistry laboratories as of 10/17/25 (private-well table, PDF)', 'url': SUMMARY},
       {'label': 'LDH brochure: Private Water Well Testing in Louisiana (PDF)', 'url': BRO},
+      {'label': 'Our guide: Louisiana private wells after a flood or hurricane (LDH shock chlorination steps and bleach table, $40 or no-cost bacteria kits, 33 sample drop-off sites with pickup days)', 'url': '/guides/louisiana-private-well-after-flood-or-hurricane/'},
      ],
     })
 

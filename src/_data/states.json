@@ -1092,6 +1092,11 @@
     "label": "LDH brochure: Private Water Well Testing in Louisiana (PDF)",
     "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/PrvtWtrWllBro_2022.pdf"
    }
+,
+   {
+    "label": "Our guide: Louisiana private wells after a flood or hurricane (LDH shock chlorination steps and bleach table, $40 or no-cost bacteria kits, 33 sample drop-off sites with pickup days)",
+    "url": "/guides/louisiana-private-well-after-flood-or-hurricane/"
+   }
   ],
   "name": "Louisiana",
   "abbr": "LA"
