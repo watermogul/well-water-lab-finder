@@ -122,6 +122,7 @@ write_state('nebraska', 'Nebraska', 'NE', labs,
       {'label': 'Nebraska Extension NebGuide G1614: Certified Water Testing Laboratories in Nebraska (rev. Oct 2022)', 'url': UNL},
       {'label': 'UNL Water: Drinking water testing', 'url': UNL_WT},
       {'label': 'Southwest Nebraska Public Health Department: Private well water', 'url': SWNPHD},
+      {'label': 'Our guide: nitrate in Nebraska well water (how common it is, the $16 state nitrate kit, free NRD testing, the reverse osmosis tax credit and NRD cost-share)', 'url': '/guides/nebraska-nitrate-private-well-testing/'},
      ],
     })
 

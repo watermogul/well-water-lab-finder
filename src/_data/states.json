@@ -1032,6 +1032,10 @@
    {
     "label": "Southwest Nebraska Public Health Department: Private well water",
     "url": "https://www.swhealth.ne.gov/environmentalhealth/privatewellwater"
+   },
+   {
+    "label": "Our guide: nitrate in Nebraska well water (how common it is, the $16 state nitrate kit, free NRD testing, the reverse osmosis tax credit and NRD cost-share)",
+    "url": "/guides/nebraska-nitrate-private-well-testing/"
    }
   ],
   "name": "Nebraska",
@@ -1095,8 +1099,7 @@
    {
     "label": "LDH brochure: Private Water Well Testing in Louisiana (PDF)",
     "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/PrvtWtrWllBro_2022.pdf"
-   }
-,
+   },
    {
     "label": "Our guide: Louisiana private wells after a flood or hurricane (LDH shock chlorination steps and bleach table, $40 or no-cost bacteria kits, 33 sample drop-off sites with pickup days)",
     "url": "/guides/louisiana-private-well-after-flood-or-hurricane/"
