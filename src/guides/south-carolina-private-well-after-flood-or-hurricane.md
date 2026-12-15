@@ -140,7 +140,7 @@ The 2018 disinfection brochure lists older office details (for example, separate
 
 For a faster or local option, SCDES's testing page points to a commercial laboratory for chemicals it doesn't test (volatile organic chemicals, herbicides, pesticides and other synthetic organics), and HGIC 3801 says to have post-disinfection water tested by a certified lab.
 
-SCDES's CELMapp is the state's search for certified commercial labs. Its details table (last refreshed November 11, 2026) lists **23 active labs certified for total coliform/E. coli under the Safe Drinking Water Act: 17 in South Carolina and 6 out of state.** We pulled this with read-only queries to the public map service behind CELMapp on 2026-12-10. Neither CELMapp nor this list says which labs accept samples from homeowners or what they charge; call first.
+SCDES's CELMapp is the state's search for certified commercial labs. Its details table (last refreshed November 11, 2026) lists **23 active labs certified for total coliform/E. coli under the Safe Drinking Water Act: 17 in South Carolina and 6 out of state.** We pulled this with read-only queries to the public map service behind CELMapp on 2026-12-10. Neither CELMapp nor this list says which labs accept samples from homeowners or what they charge; call first. Full addresses and each lab's other drinking-water certifications (nitrate, metals, radionuclides, PFAS) are on our [South Carolina labs page](/labs/south-carolina/) (re-pulled 2026-12-14, unchanged).
 
 | Lab | Location | Phone (as listed) |
 |---|---|---|
@@ -183,4 +183,4 @@ If your well is damaged beyond repair, or you need help paying for repairs, see 
 
 This is a summary of state guidance, not engineering or medical advice. When in doubt, call the SCDES Private Well Hotline at 1-888-761-5989.
 
-See also: [South Carolina lab search and testing program](/labs/south-carolina/), [North Carolina private wells after a flood or hurricane](/guides/north-carolina-private-well-after-flood-or-hurricane/), [Virginia private wells after a flood or hurricane](/guides/virginia-private-well-after-flood-or-hurricane/), [Massachusetts private wells after a flood or drought](/guides/massachusetts-private-well-after-flood-or-drought/) and [New York private wells after a flood or drought](/guides/new-york-private-well-after-flood-or-drought/).
+See also: [South Carolina certified labs and SCDES testing](/labs/south-carolina/), [North Carolina private wells after a flood or hurricane](/guides/north-carolina-private-well-after-flood-or-hurricane/), [Virginia private wells after a flood or hurricane](/guides/virginia-private-well-after-flood-or-hurricane/), [Massachusetts private wells after a flood or drought](/guides/massachusetts-private-well-after-flood-or-drought/) and [New York private wells after a flood or drought](/guides/new-york-private-well-after-flood-or-drought/).

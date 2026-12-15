@@ -122,37 +122,6 @@
     ],
     "last_verified": "2026-11-02"
   },
-  "south-carolina": {
-    "name": "South Carolina",
-    "abbr": "SC",
-    "list_type": "interactive search",
-    "resources": [
-      {
-        "label": "SCDES: Commercial Environmental Laboratory Mapping (CELMapp)",
-        "url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
-        "kind": "lab list",
-        "checked": "loaded"
-      },
-      {
-        "label": "SCDES: Well water quality testing services",
-        "url": "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services",
-        "kind": "program",
-        "checked": "loaded"
-      },
-      {
-        "label": "Our guide: South Carolina private wells after a flood or hurricane (SCDES steps, one-gallon bleach method, $20 SCDES bacteria kits, regional offices by county, certified labs)",
-        "url": "/guides/south-carolina-private-well-after-flood-or-hurricane/"
-      }
-    ],
-    "facts": [
-      "SCDES publishes certified commercial labs on an interactive map (CELMapp) and runs its own well-testing service."
-    ],
-    "fees": [],
-    "unverified": [
-      "The SCDES testing-services page loads through scripts our checker could not read, so we have not confirmed its current fees or intake schedule. Check that page directly."
-    ],
-    "last_verified": "2026-11-02"
-  },
   "kentucky": {
     "name": "Kentucky",
     "abbr": "KY",

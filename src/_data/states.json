@@ -1701,5 +1701,60 @@
   ],
   "name": "North Carolina",
   "abbr": "NC"
+ },
+ "south-carolina": {
+  "title": "South Carolina well water testing: SCDES $20 bacteria test, plus 17 SC labs certified for coliform and E. coli (Dec 2026)",
+  "description": "Where South Carolina well owners can get water tested: SCDES's own $20 coliform test (metals paused until at least Feb. 2027), free PFAS testing, and all 50 commercial labs SCDES certifies for drinking water, with what each is certified to test (bacteria, nitrate, lead, arsenic, radionuclides, PFAS). Checked December 14, 2026.",
+  "intro": [
+   "South Carolina well owners have two routes. The first is the state: the South Carolina Department of Environmental Services (SCDES) sells sample kits through its regional offices and health departments, runs a $20 coliform bacteria test, and offers free PFAS testing for private wells by application. Its $50 metals and minerals test is paused: the page banner says SCDES \"will not be accepting metals and mineral samples from June 1, 2026 to Jan. 31, 2027,\" with a tentative Feb. 1 restart. SCDES also says it \"DOES NOT REGULATE THE WATER QUALITY OF PRIVATE WELLS\" and recommends its tests not be used for real-estate transactions.",
+   "The second route is a commercial lab certified by SCDES. SCDES publishes these on its CELMapp map, which says its listings \"are general and do not specify parameters, methods, or analytes.\" The app does show each lab's certified methods and parameters, and so does the public map service behind it. We read all 91 labs and all 15,856 certification rows from that service on December 14, 2026 (details last refreshed November 11, 2026, unchanged since our December 10 pull) and kept the 50 labs with Safe Drinking Water Act certifications: 17 in South Carolina certified for total coliform/E. coli, 10 in South Carolina without bacteria certification, and 23 out of state.",
+   "For chemicals SCDES does not test (volatile organic chemicals, herbicides, pesticides and other synthetic organics), SCDES's testing page says to contact a commercial laboratory. To check whether a lab holds certification for a specific method or analyte, CELMapp's page says to email labcerthelp@des.sc.gov or ask the lab directly."
+  ],
+  "caveats": [
+   "Certification on CELMapp is for regulatory compliance testing. It does not say whether a lab accepts samples from homeowners, what it charges, or how fast it reports. Call first and ask whether it tests private wells and is SCDES-certified for each test you need.",
+   "The grouping is ours. \"Main\" is SCDES's own service plus South Carolina labs certified for Safe Drinking Water Act total coliform/E. coli. Labs with drinking-water certifications but no coliform/E. coli are shown separately, and out-of-state labs last. The 41 labs with only Clean Water Act or hazardous-waste certifications are left out.",
+   "Chips show selected drinking-water parameters as named in the certification rows (VOC, pesticide and PFAS counts are how many of those compounds the lab is certified for). The full parameter list by category is SCDES's Parameter List by Category PDF (dated 07/18/2024).",
+   "Names, addresses and phones are copied from the map service (names in title case where the source is all capitals). Two labs have no phone in the source. We did not check lab websites, so none are linked, and no prices are shown except SCDES's own."
+  ],
+  "main_heading": "SCDES and South Carolina labs certified for coliform and E. coli",
+  "limited_heading": "South Carolina labs with drinking-water certification but not for coliform/E. coli",
+  "limited_note": "These labs hold SCDES Safe Drinking Water Act certifications for chemistry only (for example pH, chlorine, minerals, metals, radiochemistry or PFAS). Useful only for those specific tests.",
+  "oos_heading": "Out-of-state labs certified by South Carolina",
+  "oos_note": [
+   "These 23 labs outside South Carolina hold SCDES drinking-water certifications, mostly for chemistry (metals, VOCs, pesticides, PFAS, radiochemistry); 6 of them are also certified for total coliform/E. coli. Bacteria samples must reach a lab quickly, so for coliform an in-state lab or SCDES is usually more practical. For chemistry, ask the lab about shipping kits."
+  ],
+  "chips_label": "SCDES drinking-water certifications (selected):",
+  "resources": [
+   {
+    "label": "SCDES: Well Water Quality Testing Services (kits, fees, free tests for over-65 and public assistance, metals pause)",
+    "url": "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+   },
+   {
+    "label": "SCDES: Commercial Environmental Laboratory Mapping (CELMapp) page",
+    "url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp"
+   },
+   {
+    "label": "SCDES: CELMapp application (filter by Drinking Water + Microbiology or Trace Metals)",
+    "url": "https://gis.des.sc.gov/commerciallabs/"
+   },
+   {
+    "label": "SCDES: Parameter List by Category (PDF, 07/18/2024)",
+    "url": "https://des.sc.gov/sites/des/files/Documents/BRLS/LabCert/ParameterListByCategory.pdf"
+   },
+   {
+    "label": "SCDES: PFAS page (free PFAS testing for private wells, application link)",
+    "url": "https://des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas"
+   },
+   {
+    "label": "SCDES: Local and regional offices (where to get sample kits)",
+    "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+   },
+   {
+    "label": "Our guide: South Carolina private wells after a flood or hurricane (SCDES steps, one-gallon bleach method, $20 SCDES bacteria kits, regional offices by county, certified labs)",
+    "url": "/guides/south-carolina-private-well-after-flood-or-hurricane/"
+   }
+  ],
+  "name": "South Carolina",
+  "abbr": "SC"
  }
 }

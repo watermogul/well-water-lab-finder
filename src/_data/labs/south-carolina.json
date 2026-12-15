@@ -1,0 +1,1013 @@
+{
+ "state": "South Carolina",
+ "slug": "south-carolina",
+ "abbr": "SC",
+ "list_source": {
+  "name": "SCDES CELMapp: certified commercial environmental laboratories (Safe Drinking Water Act certifications)",
+  "page_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+  "program_url": "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services",
+  "report_date": "map service details last refreshed November 11, 2026; queried December 14, 2026"
+ },
+ "last_verified": "2026-12-14",
+ "labs": [
+  {
+   "name": "SCDES residential well testing (kits from an SCDES regional office or health department)",
+   "address": "Sample kits from SCDES regional offices or health departments (see the local offices link below); SCDES headquarters 2600 Bull St., Columbia, SC 29201",
+   "city": "Columbia",
+   "phone": "(888) 761-5989",
+   "website": "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services",
+   "detail": "Not on CELMapp, which lists commercial labs only. SCDES says a well owner \"can obtain a sample kit from their local\" SCDES Regional Office or Health Department, and that SCDES accepts samples on Mondays, Tuesdays, and Wednesdays. Do not pay at drop-off; the invoice comes with the results.",
+   "note": "Coliform bacteria test $20 (total coliform; if positive, the same sample is tested for E. coli; results by mail in two to three weeks). Metals and minerals $50 (alkalinity, calcium, chloride, copper, hardness, iron, lead, magnesium, manganese, nitrate/nitrite, pH and zinc; results in eight to twelve weeks); fluoride, sodium, TDS and other inorganics $25 each. The page banner says the SCDES lab \"will not be accepting metals and mineral samples from June 1, 2026 to Jan. 31, 2027\" with a tentative Feb. 1 restart (a lower section still says Nov. 30 / Dec. 1, 2026). Free once a year: one coliform test and one metals and minerals analysis for people over 65 or on public assistance (bring a driver's license or proof of assistance); a new well's first coliform test is free for owners who applied for a well permit. SCDES recommends these tests not be used for real-estate transactions and does not test VOCs, herbicides, pesticides or other synthetic organics (use a commercial lab). Toll-free private well line 1-888-761-5989. PFAS: SCDES says \"If you have a private drinking water well, you can apply to have your well tested for PFAS free of charge\"; SCDES staff or contractors sample, and owners of wells with PFAS detected may be eligible for filtration or funding to connect to public water.",
+   "group": "main",
+   "source_name": "SCDES: Well Water Quality Testing Services",
+   "source_url": "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services",
+   "source_date": "live page, no date printed; read 2026-12-14",
+   "source_url_2": "https://des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas",
+   "source_name_2": "SCDES PFAS page (free private well PFAS testing by application)",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Alliance Technical Group LLC - Columbia",
+   "address": "215B Stoneridge Dr, Columbia, SC 29210-8009",
+   "city": "Columbia",
+   "phone": "(864) 232-1556",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrite",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 40572001; 8 Safe Drinking Water Act parameters in 4 categories. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Alliance Technical Group LLC - Greenville",
+   "address": "426 Fairforest Way, Greenville, SC 29607",
+   "city": "Greenville",
+   "phone": "(864) 232-1556",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "Fluoride",
+    "pH",
+    "VOCs (52 listed)",
+    "Pesticides/SOCs (6 listed)"
+   ],
+   "detail": "SCDES lab certification permit 23105001; 104 Safe Drinking Water Act parameters in 10 categories. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Aquatic Analytics LLC",
+   "address": "1180 Drop Off Dr Ste 101, Summerville, SC 29483-7233",
+   "city": "Summerville",
+   "phone": "(843) 471-1933",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 08565001; 11 Safe Drinking Water Act parameters in 5 categories. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Black Creek Lab",
+   "address": "871 McNair Cemetery Rd, Ruby, SC 29741",
+   "city": "Ruby",
+   "phone": "(843) 634-7010",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 13565001; 4 Safe Drinking Water Act parameters in 3 categories. Full SDW list: Residual chlorine; Temperature; Total coliform/E. coli; pH.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Data Resources Incorporated",
+   "address": "1410 Saint Andrews Rd Ste 200, Columbia, SC 29210-5931",
+   "city": "Columbia",
+   "phone": "(803) 561-0331",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 40569001; 6 Safe Drinking Water Act parameters in 3 categories. Full SDW list: Heterotrophic bacteria; Residual chlorine; Specific conductance; Temperature; Total coliform/E. coli; pH. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Davis & Brown Inc",
+   "address": "124 W McIver Rd, Florence, SC 29501-1515",
+   "city": "Florence",
+   "phone": "(843) 665-6746",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 21117001; 36 Safe Drinking Water Act parameters in 6 categories. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Environmental Systems Testing Services LLC",
+   "address": "2124 Wilderness Rd., Conway, SC 29526",
+   "city": "Conway",
+   "phone": "(843) 347-7688",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 26101001; 8 Safe Drinking Water Act parameters in 3 categories. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins Columbia",
+   "address": "15 Thames Valley Rd, Irmo, SC 29063",
+   "city": "Irmo",
+   "phone": null,
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 32571001; 18 Safe Drinking Water Act parameters in 5 categories. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "FMU Freshwater Ecology Center",
+   "address": "3742 North Williston Rd., Florence, SC 29502",
+   "city": "Florence",
+   "phone": "(843) 661-4470",
+   "accredited_for": [
+    "Total coliform / E. coli"
+   ],
+   "detail": "SCDES lab certification permit 21908001; 4 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; Total coliform/E. coli; Total coliform/E. coli (MPN). Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "General Environmental Laboratories Inc",
+   "address": "121 Mead Rd Ste E, Hardeeville, SC 29927-4425",
+   "city": "Hardeeville",
+   "phone": null,
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 27553001; 6 Safe Drinking Water Act parameters in 4 categories. Full SDW list: Nitrate-nitrogen; Residual chlorine; Specific conductance; Temperature; Total coliform/E. coli; pH. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Goldie Associates",
+   "address": "210 W North 2nd St, Seneca, SC 29678-3235",
+   "city": "Seneca",
+   "phone": "(864) 882-8194",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 04108001; 19 Safe Drinking Water Act parameters in 6 categories. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "JG Environmental Inc",
+   "address": "7776 Flat Rock Rd, Kershaw, SC 29067",
+   "city": "Kershaw",
+   "phone": "(803) 475-6570",
+   "accredited_for": [
+    "Total coliform / E. coli"
+   ],
+   "detail": "SCDES lab certification permit 29101001; 3 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; Total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "L&L Environmental Ware Shoals",
+   "address": "97 S Greenwood Ave, Ware Shoals, SC 29692",
+   "city": "Ware Shoals",
+   "phone": "(864) 456-2696",
+   "accredited_for": [
+    "Total coliform / E. coli"
+   ],
+   "detail": "SCDES lab certification permit 24001001; 3 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; Total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Pace Analytical Services LLC",
+   "address": "106 Vantage Point Dr, West Columbia, SC 29172",
+   "city": "West Columbia",
+   "phone": "(704) 977-0963",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 32010001; 5 Safe Drinking Water Act parameters in 3 categories. Full SDW list: Heterotrophic bacteria; Residual chlorine; Temperature; Total coliform/E. coli; pH. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "South East Utilities Services, LLC",
+   "address": "7133 SC-908, Gresham, SC 29546",
+   "city": "Gresham",
+   "phone": "(843) 874-0482",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 33555001; 4 Safe Drinking Water Act parameters in 3 categories. Full SDW list: Residual chlorine; Temperature; Total coliform/E. coli; pH. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Trident Labs Services Inc",
+   "address": "9104 Canvas Ln, Ladson, SC 29456",
+   "city": "Ladson",
+   "phone": "(843) 871-4999",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 10122001; 35 Safe Drinking Water Act parameters in 7 categories. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Water Systems Inc",
+   "address": "3911 Edmund Hwy, West Columbia, SC 29170",
+   "city": "West Columbia",
+   "phone": "(803) 218-8439",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 32576001; 6 Safe Drinking Water Act parameters in 4 categories. Full SDW list: Heterotrophic bacteria; Residual chlorine; Temperature; Total coliform/E. coli; Total dissolved solids; pH. Also certified under: Clean Water Act.",
+   "group": "main",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "EA Services LLC",
+   "address": "6365 St. Andrew’s Road, Lexington, SC 29212-3125",
+   "city": "Lexington",
+   "phone": "(803) 796-9231",
+   "accredited_for": [
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 32583001; 3 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; pH. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Earth Sciences Inc",
+   "address": "1865 Avenue B N Bldg 177, North Charleston, SC 29405-1820",
+   "city": "North Charleston",
+   "phone": "(843) 554-1792",
+   "accredited_for": [],
+   "detail": "SCDES lab certification permit 10016001; 1 Safe Drinking Water Act parameter in 1 category. Full SDW list: Temperature. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "GEL Engineering LLC",
+   "address": "2040 Savage Rd, Charleston, SC 29407-4731",
+   "city": "Charleston",
+   "phone": "(843) 769-7378",
+   "accredited_for": [
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 10585001; 4 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Specific conductance; Temperature; pH. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "GEL Laboratories LLC (permit 10120001)",
+   "address": "2040 Savage Rd, Charleston, SC 29407-4731",
+   "city": "Charleston",
+   "phone": "(843) 556-8171",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids",
+    "Uranium",
+    "PFAS (6 listed)"
+   ],
+   "detail": "SCDES lab certification permit 10120001; 43 Safe Drinking Water Act parameters in 8 categories. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "GEL Laboratories LLC (permit 10120002)",
+   "address": "2040 Savage Rd, Charleston, SC 29407-4731",
+   "city": "Charleston",
+   "phone": "(843) 556-8171",
+   "accredited_for": [
+    "Gross alpha",
+    "Radium"
+   ],
+   "detail": "SCDES lab certification permit 10120002; 8 Safe Drinking Water Act parameters in 1 category. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "International Product Assurance Laboratories",
+   "address": "100 Clemson Research Boulevard, Anderson, SC 29625",
+   "city": "Anderson",
+   "phone": "(864) 646-8453",
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese"
+   ],
+   "detail": "SCDES lab certification permit 04584001; 15 Safe Drinking Water Act parameters in 1 category. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Pace Analytical Services LLC Greenwood",
+   "address": "405 Sullivan St, Greenwood, SC 29649-2908",
+   "city": "Greenwood",
+   "phone": "(704) 572-1652",
+   "accredited_for": [],
+   "detail": "SCDES lab certification permit 24562001; 2 Safe Drinking Water Act parameters in 1 category. Full SDW list: Residual chlorine; Temperature. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "US Water Services Corporation-Hartsville",
+   "address": "953 N Rolling Rd, Hartsville, SC 29550-7765",
+   "city": "Hartsville",
+   "phone": "(843) 332-2973",
+   "accredited_for": [
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 16659001; 3 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; pH. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Utility Laboratory Services LLC",
+   "address": "127 Ridge Pointe Dr, Gaston, SC 29053-8101",
+   "city": "Gaston",
+   "phone": "(803) 608-4948",
+   "accredited_for": [
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 32579001; 3 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; pH. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Weston & Sampson Services Inc",
+   "address": "3955 Faber Pl Dr Ste 300, North Charleston, SC 29405",
+   "city": "North Charleston",
+   "phone": "(843) 693-6016",
+   "accredited_for": [
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 10594001; 3 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Residual chlorine; Temperature; pH. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act.",
+   "group": "limited",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Alliance Technical Group LLC - Akron",
+   "address": "3310 Win St, Cuyahoga Falls, OH 44223-3790",
+   "city": "Cuyahoga Falls",
+   "phone": null,
+   "accredited_for": [
+    "PFAS (12 listed)"
+   ],
+   "detail": "SCDES lab certification permit 92016001; 12 Safe Drinking Water Act parameters in 1 category. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Analytical Services Inc",
+   "address": "130 Allen Brook Ln, Williston, VT 05495",
+   "city": "Williston",
+   "phone": null,
+   "accredited_for": [],
+   "detail": "SCDES lab certification permit 62002001; 1 Safe Drinking Water Act parameter in 1 category. Full SDW list: Cryptosporidium. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Cape Fear Analytical LLC",
+   "address": "3306 Kitty Hawk Rd Ste 120, Wilmington, NC 28405-8784",
+   "city": "Wilmington",
+   "phone": "(910) 795-0421",
+   "accredited_for": [
+    "Pesticides/SOCs (2 listed)"
+   ],
+   "detail": "SCDES lab certification permit 99063001; 2 Safe Drinking Water Act parameters in 1 category. Full SDW list: 2,3,7,8-TCDD; 2,3,7,8-TETRACHLORODI-P,DIOXIN. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Cornwell Engineering Group Laboratory",
+   "address": "712 Gum Rock Ct, Newport News, VA 23606-2524",
+   "city": "Newport News",
+   "phone": "(757) 873-1534",
+   "accredited_for": [
+    "Pesticides/SOCs (5 listed)"
+   ],
+   "detail": "SCDES lab certification permit 93013001; 11 Safe Drinking Water Act parameters in 4 categories. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eberline Analytical Corporation",
+   "address": "601 Scarboro Rd, Oak Ridge, TN 37830",
+   "city": "Oak Ridge",
+   "phone": null,
+   "accredited_for": [
+    "Gross alpha",
+    "Radium"
+   ],
+   "detail": "SCDES lab certification permit 84013001; 6 Safe Drinking Water Act parameters in 1 category. Full SDW list: Gross alpha; Gross beta; Radium 226; Radium 228; Strontium 90; Tritium. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "EMSL Analytical Inc",
+   "address": "200 Rte 130 N, Cinnaminson, NJ 08077",
+   "city": "Cinnaminson",
+   "phone": null,
+   "accredited_for": [
+    "Lead",
+    "Copper",
+    "Uranium"
+   ],
+   "detail": "SCDES lab certification permit 94017001; 6 Safe Drinking Water Act parameters in 4 categories. Full SDW list: Asbestos; Copper; Cryptosporidium; Lead; Temperature; Uranium. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "EMSL Analytical Inc - Charlotte",
+   "address": "10801 Southern Loop Blvd, Pineville, NC 28134",
+   "city": "Pineville",
+   "phone": null,
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Fluoride"
+   ],
+   "detail": "SCDES lab certification permit 99067001; 11 Safe Drinking Water Act parameters in 4 categories.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Environmental Chemists Inc",
+   "address": "6602 Windmill Way, Wilmington, NC 28405-3745",
+   "city": "Wilmington",
+   "phone": null,
+   "accredited_for": [
+    "Total coliform / E. coli"
+   ],
+   "detail": "SCDES lab certification permit 99056001; 2 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Temperature; Total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Environmental Hazards Services LLC",
+   "address": "7469 Whitepine Rd, Richmond, VA 23237",
+   "city": "Richmond",
+   "phone": "(804) 275-4788",
+   "accredited_for": [
+    "Lead",
+    "Copper"
+   ],
+   "detail": "SCDES lab certification permit 93012001; 2 Safe Drinking Water Act parameters in 1 category. Full SDW list: Copper; Lead. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins Built Environment Testing - Cary",
+   "address": "730 SE Maynard Rd, Cary, NC 27511",
+   "city": "Cary",
+   "phone": "(919) 800-9366",
+   "accredited_for": [],
+   "detail": "SCDES lab certification permit 99065001; 1 Safe Drinking Water Act parameter in 1 category. Full SDW list: Asbestos. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins Charlotte",
+   "address": "449 Springbrook Rd, Charlotte, NC 28217",
+   "city": "Charlotte",
+   "phone": "(704) 529-6364",
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Pesticides/SOCs (2 listed)"
+   ],
+   "detail": "SCDES lab certification permit 99012002; 4 Safe Drinking Water Act parameters in 3 categories. Full SDW list: 1,2-DIBROMO-3-CHLOROPROPANE(DBCP); 1,2-DIBROMOETHANE (EDB); Temperature; Total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins Lancaster Laboratories Environment Testing LLC",
+   "address": "2425 New Holland Pike, Lancaster, PA 17601-5994",
+   "city": "Lancaster",
+   "phone": "(717) 656-2300",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 89002002; 38 Safe Drinking Water Act parameters in 6 categories. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins Orlando",
+   "address": "481 Newburyport Ave, Altamonte Springs, FL 32701",
+   "city": "Altamonte Springs",
+   "phone": "(407) 339-5984",
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids",
+    "VOCs (53 listed)",
+    "Pesticides/SOCs (42 listed)"
+   ],
+   "detail": "SCDES lab certification permit 96045001; 137 Safe Drinking Water Act parameters in 10 categories. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins Savannah",
+   "address": "7001 Chatham Center Drive, Savannah, GA 31405",
+   "city": "Savannah",
+   "phone": null,
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids"
+   ],
+   "detail": "SCDES lab certification permit 98001001; 14 Safe Drinking Water Act parameters in 6 categories. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Eurofins South Bend",
+   "address": "110 S Hill St, South Bend, IN 46617-2702",
+   "city": "South Bend",
+   "phone": null,
+   "accredited_for": [
+    "Nitrate",
+    "Nitrite",
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Iron",
+    "Manganese",
+    "Sodium",
+    "Fluoride",
+    "pH",
+    "Total dissolved solids",
+    "Uranium",
+    "Gross alpha",
+    "Radium",
+    "VOCs (24 listed)",
+    "Pesticides/SOCs (49 listed)",
+    "PFAS (6 listed)"
+   ],
+   "detail": "SCDES lab certification permit 95005001; 126 Safe Drinking Water Act parameters in 13 categories. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "K&W Laboratories LLC",
+   "address": "1121 Hwy 24/27W, Midland, NC 28107",
+   "city": "Midland",
+   "phone": null,
+   "accredited_for": [
+    "Total coliform / E. coli",
+    "Nitrate",
+    "Nitrite",
+    "Lead",
+    "pH"
+   ],
+   "detail": "SCDES lab certification permit 99051001; 8 Safe Drinking Water Act parameters in 5 categories.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Nova Biologicals Inc",
+   "address": "1775 E Loop 336 Ste 4, Conroe, TX 77301",
+   "city": "Conroe",
+   "phone": "(936) 756-5333",
+   "accredited_for": [
+    "Total coliform / E. coli"
+   ],
+   "detail": "SCDES lab certification permit 82016001; 2 Safe Drinking Water Act parameters in 2 categories. Full SDW list: Temperature; Total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Onterris Laboratories, LLC",
+   "address": "1941 Reymet Rd, Richmond, VA 23237",
+   "city": "Richmond",
+   "phone": "(804) 358-8295",
+   "accredited_for": [
+    "Lead"
+   ],
+   "detail": "SCDES lab certification permit 93016001; 1 Safe Drinking Water Act parameter in 1 category. Full SDW list: Lead. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Pace Analytical Services LLC Asheville",
+   "address": "2225 Riverside Dr, Asheville, NC 28804-9623",
+   "city": "Asheville",
+   "phone": "(910) 682-0080",
+   "accredited_for": [
+    "Total coliform / E. coli"
+   ],
+   "detail": "SCDES lab certification permit 99030001; 1 Safe Drinking Water Act parameter in 1 category. Full SDW list: Total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Pace Analytical Services LLC Florida",
+   "address": "8 E Tower Cir, Ormond Beach, FL 32174-8759",
+   "city": "Ormond Beach",
+   "phone": null,
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese",
+    "VOCs (23 listed)"
+   ],
+   "detail": "SCDES lab certification permit 96042001; 38 Safe Drinking Water Act parameters in 2 categories. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Pace Analytical Services LLC Huntersville",
+   "address": "9800 Kincey Ave Ste 100, Huntersville, NC 28078",
+   "city": "Huntersville",
+   "phone": "(910) 682-0080",
+   "accredited_for": [
+    "VOCs (5 listed)",
+    "Pesticides/SOCs (7 listed)"
+   ],
+   "detail": "SCDES lab certification permit 99006003; 16 Safe Drinking Water Act parameters in 3 categories. Not certified in South Carolina for drinking-water total coliform/E. coli.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "Pace Analytical Services LLC Minnesota",
+   "address": "1700 Elm St Ste 200, Minneapolis, MN 55414",
+   "city": "Minneapolis",
+   "phone": null,
+   "accredited_for": [
+    "Pesticides/SOCs (2 listed)"
+   ],
+   "detail": "SCDES lab certification permit 74003001; 2 Safe Drinking Water Act parameters in 1 category. Full SDW list: 2,3,7,8-TCDD; 2,3,7,8-TETRACHLORODI-P,DIOXIN. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "name": "SGS North America Inc Dayton",
+   "address": "2235 Rt 130 Bldg B, Dayton, NJ 08810",
+   "city": "Dayton",
+   "phone": "(732) 329-0200",
+   "accredited_for": [
+    "Arsenic",
+    "Lead",
+    "Copper",
+    "Manganese"
+   ],
+   "detail": "SCDES lab certification permit 94009001; 16 Safe Drinking Water Act parameters in 1 category. Not certified in South Carolina for drinking-water total coliform/E. coli. Also certified under: Clean Water Act, Solid and Hazardous Waste.",
+   "group": "outofstate",
+   "source_name": "SCDES CELMapp (Commercial Environmental Laboratory Mapping): certified commercial labs and their Safe Drinking Water Act certifications",
+   "source_url": "https://des.sc.gov/programs/bureau-regional-laboratory-services/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp",
+   "source_date": "certification details last refreshed November 11, 2026 (per the map service); queried 2026-12-14",
+   "source_url_2": "https://gis.des.sc.gov/commerciallabs/",
+   "source_name_2": "the CELMapp application",
+   "last_verified": "2026-12-14"
+  }
+ ]
+}
